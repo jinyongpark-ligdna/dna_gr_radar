@@ -1,0 +1,62 @@
+{
+  "members": {
+    "last_updated": "2026-06-15 05:11:44",
+    "status": "success",
+    "added": 14,
+    "updated": 286,
+    "deleted": 0,
+    "message": "의원 데이터 업데이트 완료"
+  },
+  "staff": {
+    "last_updated": "2026-06-15 05:11:47",
+    "status": "success",
+    "added": 121,
+    "updated": 167,
+    "deleted": 84,
+    "message": "보좌진 데이터 업데이트 완료 - 신규 보좌진 변동 215건 감지",
+    "snapshot_path": "data\\staff_snapshots\\staff_snapshot_20260615_051145.csv",
+    "new_event_count": 215,
+    "total_event_count": 251,
+    "event_count": 251
+  },
+  "committees": {
+    "last_updated": "2026-06-15 05:11:47",
+    "status": "success",
+    "added": 5,
+    "updated": 270,
+    "deleted": 5,
+    "message": "상임위 데이터 업데이트 완료"
+  },
+  "schedule": {
+    "last_updated": "2026-06-15 05:13:27",
+    "status": "success",
+    "added": 0,
+    "updated": 153,
+    "deleted": 0,
+    "message": "일정 데이터 업데이트 완료"
+  },
+  "bills": {
+    "last_updated": "2026-06-15 05:13:27",
+    "status": "success",
+    "added": 0,
+    "updated": 0,
+    "deleted": 0,
+    "message": "법안 데이터 업데이트 구조 확인 완료"
+  },
+  "news_keywords": {
+    "last_updated": "2026-06-15 05:13:27",
+    "status": "success",
+    "added": 0,
+    "updated": 0,
+    "deleted": 0,
+    "message": "뉴스/키워드 데이터 업데이트 구조 확인 완료"
+  },
+  "personnel": {
+    "last_updated": "2026-06-15 05:13:29",
+    "status": "success",
+    "added": 0,
+    "updated": 178,
+    "deleted": 0,
+    "message": "정부 인사 데이터 업데이트 완료 (20260516~20260615)"
+  }
+}
